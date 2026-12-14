@@ -1,0 +1,6 @@
+# Use Python 3.11-3.14. ONNX Runtime wheels are not currently available for Python 3.15.
+pandas
+Pillow
+PyMuPDF
+rapidocr>=3.10.0
+onnxruntime

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+
+# Private invoice source documents and generated OCR artifacts
+rapid_ocr_gpu/inputs/
+rapid_ocr_gpu/outputs/
+
+# Local notebook checkpoints
+.ipynb_checkpoints/
